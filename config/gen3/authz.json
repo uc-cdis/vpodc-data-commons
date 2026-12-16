@@ -33,8 +33,7 @@
       ]
     },
     "*": {
-      "loginRequired": true,
-      "authz": ["/user-in-yaml"]
+      "loginRequired": true
     }
   }
 }
