@@ -1,7 +1,30 @@
 [
   {
     "tabTitle": "Patients",
-    "charts": {},
+    "chartsSection": {
+      "title": "Charts",
+      "enabled": true,
+      "showLegends": {
+        "enabled": true
+      },
+      "charts": {
+        "oncology_primaries.PrimarysiteX": {
+          "chartType": "horizontalStacked",
+          "title": "Primary Site",
+          "showLegendInChart": false
+        },
+        "oncology_primaries.Stagegroupclinical": {
+          "chartType": "horizontalStacked",
+          "title": "Cancer Stage",
+          "showLegendInChart": false
+        },
+        "clinical_demographics.Gender": {
+          "chartType": "horizontalStacked",
+          "title": "Biological Sex",
+          "showLegendInChart": false
+        }
+      }
+    },
     "filters": {
       "tabs": [
         {
