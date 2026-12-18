@@ -82,8 +82,6 @@ export const getServerSideProps: GetServerSideProps<AppConfig> = async (
   const configPath = `${GEN3_COMMONS_NAME}/apps/${appName}.json`;
   const contentDb = ContentSource.getContentDatabase();
 
-  console.log("loading app", appName);
-
   try {
     // some apps don't require a configuration file
     const config: Record<string, any> = (await contentDb.exists(configPath))
